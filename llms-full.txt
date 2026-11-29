@@ -64,13 +64,13 @@ Forward34 S.A. de C.V. es la entidad legal y comercial que contrata, opera y fac
 
 ##### Quién puede adaptarse a la IA en tu empresa
 
+- 26 de noviembre de 2026 IA en las empresas mexicanas: lo que el estudio de Anthropic dice sobre los puestos Se produce más, se contrata menos y los roles cambian. Eso vio Anthropic en 58 empresas de EE. UU., y eso conviene discutir en México.
+
+##### IA en las empresas mexicanas: lo que el estudio de Anthropic dice sobre los puestos
+
 - 17 de noviembre de 2026 El trabajo que tu empresa necesita y nadie alcanza a hacer Seguimientos y revisiones valiosas se postergan por falta de capacidad. La oportunidad de la IA también está en el trabajo que hoy queda sin hacer.
 
 ##### El trabajo que tu empresa necesita y nadie alcanza a hacer
-
-- 10 de noviembre de 2026 Lo que cuesta revisar el trabajo de la IA El tiempo que el equipo dedica a revisar y corregir también forma parte del costo de la IA. Por qué importa el trabajo que queda pendiente después de una respuesta.
-
-##### Lo que cuesta revisar el trabajo de la IA
 
 ---
 
@@ -449,6 +449,52 @@ Si no puedes contestar las dos primeras con nombres y no con impresiones, ahí e
 Forward34 es una empresa de despliegue de IA. Entender quién puede adaptarse a estas herramientas, y qué necesita para lograrlo, es de las conversaciones que más me interesa tener con un director antes de decidir qué desplegar.
 
 Si en tu empresa la gente dice que ahorra tiempo y tú no lo ves, cuéntame qué estás viendo y conversemos.
+
+---
+
+## Blog: IA en empresas mexicanas: qué dice Anthropic de los puestos
+
+URL: https://forward34.com/blog/ia-empresas-mexicanas-estudio-anthropic-puestos.html
+
+### IA en las empresas mexicanas: lo que el estudio de Anthropic dice sobre los puestos
+
+26 de noviembre de 2026 Por Héctor Hernández, CEO de Forward34 · 4 min de lectura
+
+Cuando una empresa en México habla de IA, la primera conversación suele ser de recorte: cuánta gente me puedo ahorrar. El estudio que acabo de leer describe otra cosa. Se produce más, se contrata menos y el trabajo de las personas cambia antes de que el organigrama lo nombre.
+
+Eso aparece en el reporte «Working with AI», que Anthropic publicó el 23 de noviembre de 2026 a partir de entrevistas en 58 empresas de Estados Unidos. No es un hallazgo sobre herramientas. Es un hallazgo sobre puestos y contratación cuando la IA ya está dentro de la operación. En México, esa parte de la conversación todavía ocurre poco.
+
+#### Se produce más, y aun así se contrata menos
+
+Según el reporte, la mayoría de los usos de IA aportan valor al aumentar la producción de la empresa: aceleran trabajo que ya se hacía o mejoran lo que se ofrece al cliente. Recortar costos aparece menos de lo que uno esperaría.
+
+Al mismo tiempo, solo dos empresas eliminaron un puesto por completo. Pero dos terceras partes reportaron contratar menos por la IA, y nueve describieron recortes de contratistas, muchos ya subcontratados fuera del país. Los autores advierten que esto podría ser una señal temprana para la industria internacional de servicios empresariales.
+
+No tengo datos sobre cuánto está pasando ya en las empresas mexicanas que prestan servicios a clientes del exterior, y no quiero inventarlos. Mi lectura, y es solo mía, es que conviene que esas empresas sepan qué tareas modulares ofrecen y cuáles pueden automatizarse. Y para quien contrata aquí, vale la pena decidir con tiempo hacia dónde se mueve la gente cuyo trabajo está cambiando.
+
+En las conversaciones que yo tengo, el recorte llega primero. Las mejores oportunidades suelen estar en otro lado: contestar a un cliente en minutos, cotizar en horas y no en días, no perder el pedido que llegó por WhatsApp un sábado. Cuando una empresa solo busca recortar, suele toparse con la resistencia de su propia gente y se queda con poco.
+
+#### Los roles cambian cuando el valor es alto
+
+El estudio también halló que los usos de mayor valor exigieron cambiar procesos o roles. En algunos casos, una persona pasó a llevar un flujo completo, y el equipo se movió hacia las tareas que la IA todavía no resuelve.
+
+Un ejemplo que cita el reporte: tres despachos de abogados usan la misma tecnología y el destino de quienes hacen el trabajo es muy distinto. En uno se automatizó una tarea rutinaria, con el riesgo de desplazar a quienes la hacían. En otro, la adopción se atoró. En el tercero, rediseñaron los roles: un abogado junior revisa el borrador de la IA junto con un senior, para no perder el criterio de saber qué es un buen texto.
+
+Eso último me parece el punto. El valor no llegó al recortar el puesto. Llegó al cambiar lo que cada persona hace y al conservar el criterio dentro del flujo.
+
+#### Quien revisa no es un estorbo: es el puesto que crece
+
+Anthropic también documentó lo que ocurre cuando se intenta ahorrar primero en quien revisa. En un caso, una empresa quiso reducir en más de 90% la contratación de revisores con un agente, y los revisores se resistieron. Automatizar un flujo por decreto generó inseguridad laboral y resistencia de los expertos que ese flujo necesita.
+
+Si la IA aumenta el volumen de lo que se produce, alguien tiene que decidir qué de eso se puede usar. El puesto de quien revisa y responde no desaparece: se vuelve más importante. Intentarlo recortar antes de reorganizar el trabajo es, según el estudio, una forma segura de atascar la adopción.
+
+Aquí veo una distancia parecida, aunque por otra razón. Según el Work Trend Index 2024 de Microsoft y LinkedIn, 82% de los trabajadores del conocimiento en México ya usa IA generativa en el trabajo. El cambio en lo que cada persona produce ya está ocurriendo. Pero según KPMG, 56% de las compañías en México no ha identificado el valor comercial de la IA. Y según Bain, 67% de las empresas en México mantiene menos de 20% de sus iniciativas de IA generativa adoptadas y escaladas. El trabajo individual se mueve. La decisión sobre puestos y contratación, todavía no.
+
+En Forward34 acompañamos a las empresas a rediseñar puestos y flujos de trabajo cuando la IA ya produce. Dejamos entregables que se puedan verificar: qué cambia en cada rol, cómo queda el flujo y si esa forma de trabajar se sostiene.
+
+Si quieres ver cómo se vería en tu empresa, escríbeme y lo platicamos, o agenda una conversación de 30 minutos.
+
+Fuentes: Anthropic (2026), Microsoft y LinkedIn (2024), KPMG México (2025) y Bain & Company (2025).
 
 ---
 
