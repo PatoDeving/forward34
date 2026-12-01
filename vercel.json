@@ -76,6 +76,25 @@
       "dest": "/blog/index.html"
     },
     {
+      "src": "/small-business/?",
+      "dest": "/small-business.html"
+    },
+    {
+      "src": "/small-business\\.html",
+      "status": 301,
+      "headers": { "Location": "/small-business" }
+    },
+    {
+      "src": "/ia-para-pequenas-empresas/?",
+      "status": 301,
+      "headers": { "Location": "/small-business" }
+    },
+    {
+      "src": "/ia-para-pequenas-empresas\\.html",
+      "status": 301,
+      "headers": { "Location": "/small-business" }
+    },
+    {
       "src": "/(consultoria-ia|servicios|empresa|descubrete|contacto|aviso-de-privacidad|recurso)/?",
       "status": 301,
       "headers": { "Location": "/$1.html" }
