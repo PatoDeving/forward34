@@ -17,6 +17,7 @@ const PAGINAS = [
     ['Inicio', '/index.html', 'https://forward34.com/'],
     ['Servicios', '/servicios.html', 'https://forward34.com/servicios.html'],
     ['Consultoría IA', '/consultoria-ia.html', 'https://forward34.com/consultoria-ia.html'],
+    ['Forward34 for Small Business', '/small-business.html', 'https://forward34.com/small-business'],
     ['Empresa', '/empresa.html', 'https://forward34.com/empresa.html'],
     ['Descúbrete+', '/descubrete.html', 'https://forward34.com/descubrete.html'],
     ['Contacto', '/contacto.html', 'https://forward34.com/contacto.html']

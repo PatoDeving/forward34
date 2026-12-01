@@ -25,6 +25,7 @@ Seis frentes de trabajo:
 - [Inicio](https://forward34.com/): posicionamiento y enfoque de la firma.
 - [Servicios](https://forward34.com/servicios.html): los seis frentes de trabajo.
 - [Consultoría IA](https://forward34.com/consultoria-ia.html): diagnóstico gratuito de madurez en IA (8 preguntas, 5 minutos) y el programa AI Sprint, de 10 semanas, para pasar de pilotos sueltos a casos de uso con impacto medible.
+- [Forward34 for Small Business](https://forward34.com/small-business): acompañamiento de 3 meses, en línea y a la medida, para negocios pequeños y medianos que quieren usar IA: visibilidad, atención a clientes, análisis de datos, IA aplicada y procesos.
 - [Empresa](https://forward34.com/empresa.html): qué es la firma y cómo trabaja.
 - [Descúbrete+](https://forward34.com/descubrete.html): la marca operativa de Forward34.
 - [Blog](https://forward34.com/blog/): análisis propios sobre adopción de inteligencia artificial en organizaciones.

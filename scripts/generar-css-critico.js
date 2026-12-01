@@ -32,7 +32,7 @@ const RAIZ = path.resolve(__dirname, '..');
 const BASE = 'http://f34.local';
 
 const PAGINAS = process.env.SOLO ? [process.env.SOLO] : [
-    'index.html', 'servicios.html', 'consultoria-ia.html', 'empresa.html',
+    'index.html', 'servicios.html', 'consultoria-ia.html', 'small-business.html', 'empresa.html',
     'descubrete.html', 'contacto.html', 'aviso-de-privacidad.html', '404.html',
     'blog/index.html',
     ...fs.readdirSync(path.join(RAIZ, 'blog'))

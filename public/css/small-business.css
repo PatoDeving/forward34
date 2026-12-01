@@ -1,0 +1,328 @@
+/* ============================================================
+   Forward34 for Small Business (/small-business)
+   Solo la carga small-business.html. Usa los tokens de improvements.css.
+   Los !important de aquí solo están donde improvements.css ya los pone
+   y hace falta un selector más específico para ganarles.
+   ============================================================ */
+
+/* Hero: el H1 es una frase larga; la escala del resto del sitio la volvía enorme. */
+.hero--small-business h1 {
+    font-size: clamp(2.3rem, 5.4vw, 4.6rem) !important;
+    line-height: 1.02 !important;
+    max-width: 18ch;
+}
+
+.hero--small-business::before {
+    background:
+        radial-gradient(55% 55% at 75% 25%, rgba(215, 255, 58, 0.3), transparent 60%),
+        radial-gradient(45% 45% at 10% 85%, rgba(11, 11, 15, 0.1), transparent 60%);
+}
+
+.sb-hero-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 1rem 1.25rem;
+    margin-top: 0.5rem;
+}
+
+.sb-cta-principal {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.hero p.sb-apoyo {
+    font-size: 0.92rem !important;
+    color: rgba(11, 11, 15, 0.68) !important;
+    margin: 0 !important;
+    max-width: 30ch !important;
+    line-height: 1.45 !important;
+}
+
+/* Texto corrido de las secciones */
+.sb-texto {
+    max-width: 760px;
+}
+
+.sb-texto p {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: rgba(11, 11, 15, 0.78);
+}
+
+.sb-texto p.sb-destacado {
+    font-family: var(--font-display);
+    font-size: clamp(1.3rem, 2.4vw, 1.75rem);
+    line-height: 1.3;
+    color: var(--ink);
+    margin-top: 1.5rem;
+}
+
+/* Áreas (tarjetas) */
+.card p.sb-titulo {
+    font-family: var(--font-display) !important;
+    font-size: 1.35rem !important;
+    line-height: 1.2 !important;
+    font-weight: 600 !important;
+    color: var(--ink) !important;
+    margin: 0 0 0.75rem !important;
+}
+
+/* Pasos: cinco en lugar de cuatro */
+.process-steps.sb-pasos {
+    grid-template-columns: repeat(5, 1fr) !important;
+}
+
+.step p.sb-paso-titulo {
+    font-family: var(--font-display) !important;
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+    color: var(--cream) !important;
+    margin: 0 0 0.5rem !important;
+}
+
+.sb-pasos-cta {
+    margin-top: 3rem;
+}
+
+/* Lo que te llevas */
+.pillar p.sb-llevas {
+    font-family: var(--font-display) !important;
+    font-size: clamp(1.25rem, 2vw, 1.6rem) !important;
+    line-height: 1.25 !important;
+    color: var(--ink) !important;
+}
+
+/* ============================================================
+   ¿Te pasa esto? — pestañas + carrusel (móvil) / cuadrícula (escritorio)
+   Sin JS se ven los dos grupos completos, uno debajo del otro.
+   ============================================================ */
+
+.sb-intro {
+    max-width: 760px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: rgba(11, 11, 15, 0.75);
+    margin: -2rem 0 2.5rem;
+}
+
+.sb-pestanas {
+    display: none; /* solo con JS */
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.js .sb-pestanas { display: flex; }
+
+.sb-pestana {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.8rem 1.25rem;
+    border-radius: 999px;
+    border: 1px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+    min-height: 44px;
+}
+
+.sb-pestana[aria-selected="true"] {
+    background: var(--ink);
+    color: var(--cream);
+}
+
+.sb-pestana:focus-visible,
+.sb-flecha:focus-visible,
+.sb-punto:focus-visible,
+.sb-tarjetas:focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 3px;
+}
+
+.sb-grupo + .sb-grupo { margin-top: 3rem; }
+.js .sb-grupo + .sb-grupo { margin-top: 0; }
+.js .sb-grupo[hidden] { display: none; }
+
+.sb-grupo h3 {
+    font-size: clamp(1.4rem, 2.4vw, 1.9rem) !important;
+    margin-bottom: 1.25rem !important;
+    color: var(--ink) !important;
+}
+
+.sb-tarjetas {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.sb-tarjeta {
+    background: var(--chalk);
+    border: 1px solid var(--line-strong);
+    border-radius: 18px;
+    padding: 1.75rem 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.sb-tarjeta p {
+    margin: 0;
+    font-size: 0.98rem;
+    line-height: 1.55;
+    color: rgba(11, 11, 15, 0.78);
+}
+
+.sb-tarjeta p.sb-pregunta {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    line-height: 1.3;
+    font-weight: 600;
+    color: var(--ink);
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid var(--line-strong);
+}
+
+.sb-etiqueta {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 0.25rem;
+}
+
+.sb-controles { display: none; }
+
+.sb-cierre {
+    margin-top: 3rem;
+    padding: 2.25rem;
+    border-radius: 18px;
+    background: var(--ink);
+}
+
+.sb-cierre p {
+    max-width: 760px;
+    color: rgba(244, 239, 230, 0.78);
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.sb-cierre p.sb-cierre-lead {
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+    line-height: 1.3;
+    color: var(--cream);
+}
+
+.sb-cierre .btn-primary {
+    background: var(--volt) !important;
+    color: var(--ink) !important;
+    border-color: var(--volt) !important;
+    margin-top: 0.5rem;
+}
+
+/* CTA final */
+.cta-full p.sb-cta-lead { margin-bottom: 2rem !important; }
+.sb-cta-acciones { display: flex; flex-wrap: wrap; gap: 1rem; }
+
+/* Escritorio mediano: cuadrícula de 2 */
+@media (max-width: 1024px) {
+    .process-steps.sb-pasos { grid-template-columns: 1fr 1fr !important; }
+    .sb-tarjetas { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Móvil: carrusel deslizable (con JS). Sin JS, las tarjetas se apilan. */
+@media (max-width: 768px) {
+    .process-steps.sb-pasos { grid-template-columns: 1fr !important; }
+    .sb-tarjetas { grid-template-columns: 1fr; }
+    .sb-intro { margin-top: -1rem; font-size: 1rem; }
+    .sb-cierre { padding: 1.75rem 1.25rem; }
+    .sb-hero-acciones { flex-direction: column; align-items: stretch; }
+    .sb-hero-acciones .btn { text-align: center; }
+    .hero p.sb-apoyo { max-width: none !important; }
+
+    .js .sb-tarjetas {
+        display: flex;
+        gap: 1rem;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding: 0.25rem 0.25rem 0.5rem;
+        margin: 0 -0.25rem;
+    }
+    .js .sb-tarjetas::-webkit-scrollbar { display: none; }
+    .js .sb-tarjeta {
+        flex: 0 0 84%; /* una tarjeta y un poco de la siguiente */
+        scroll-snap-align: start;
+    }
+
+    .js .sb-controles {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-top: 1rem;
+    }
+}
+
+.sb-flecha {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid var(--ink);
+    background: var(--cream);
+    color: var(--ink);
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.sb-flecha:disabled { opacity: 0.35; cursor: default; }
+
+.sb-puntos {
+    display: flex;
+    gap: 0.15rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Área de toque de 32px; el punto visible es de 10px. */
+.sb-punto {
+    width: 32px;
+    height: 32px;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sb-punto::before {
+    content: '';
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 1px solid var(--ink);
+    background: transparent;
+}
+
+.sb-punto[aria-current="true"]::before { background: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) {
+    .js .sb-tarjetas { scroll-behavior: auto; }
+}
