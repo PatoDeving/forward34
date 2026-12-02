@@ -25,6 +25,7 @@ const PAGINAS = [
 
 // Del más reciente al más antiguo, igual que blog/index.html.
 const BLOG = [
+    'quien-responde-cuando-el-agente-se-equivoca',
     'quien-puede-adaptarse-a-la-ia-en-tu-empresa',
     'ia-empresas-mexicanas-estudio-anthropic-puestos',
     'el-trabajo-que-tu-empresa-necesita-y-nadie-alcanza-a-hacer',
