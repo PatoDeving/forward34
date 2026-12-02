@@ -536,6 +536,54 @@ Trabajamos en modalidad híbrida con organizaciones de toda América Latina.
 
 ---
 
+## Blog: ¿Quién responde cuando el agente se equivoca?
+
+URL: https://forward34.com/blog/quien-responde-cuando-el-agente-se-equivoca.html
+
+### ¿Quién responde cuando el agente se equivoca?
+
+1 de diciembre de 2026 Por Héctor Hernández · 6 min de lectura
+
+Creo que casi toda conversación sobre agentes de IA empieza por lo que hacen: contestan clientes, cotizan, registran pedidos, mueven información de un sistema a otro. Hay otra pregunta que conviene hacerse antes de ponerlos a trabajar y que casi nunca va primero: cuando el agente se equivoque, ¿quién responde?
+
+#### Lo que dijo un tribunal sobre un chatbot
+
+En noviembre de 2022, Jake Moffatt entró al sitio de Air Canada para comprar un vuelo después de la muerte de su abuela. El chatbot de la aerolínea le dijo que podía viajar y pedir la tarifa por duelo después, dentro de los 90 días siguientes a la emisión del boleto. No era cierto. Otra página del mismo sitio decía que esa tarifa no aplica una vez hecho el viaje.
+
+Cuando Moffatt reclamó, Air Canada argumentó que no podía responder por la información que daba su chatbot. En los hechos, escribió el tribunal, la aerolínea sugería que el chatbot era una entidad legal separada, responsable de sus propios actos. La respuesta fue directa: «Debería ser obvio para Air Canada que es responsable de toda la información de su sitio web. No hace diferencia si la información viene de una página estática o de un chatbot». La decisión es del Civil Resolution Tribunal de Columbia Británica, del 14 de febrero de 2024, y la traducción es mía.
+
+Es un caso de reclamaciones menores en Canadá, por poco más de 800 dólares canadienses, con un chatbot de información y no con un agente que ejecuta acciones. No es derecho mexicano ni obliga a nadie aquí. Lo cito por su lógica, que cualquier cliente entiende sin abogado: lo que dice tu sitio lo dijiste tú. Y si eso vale para un chatbot que sólo informa, vale todavía más para un agente que cotiza, confirma o registra algo en tu nombre.
+
+#### Las empresas todavía no se ponen de acuerdo
+
+Se podría pensar que las empresas grandes, con áreas de riesgo y comités, ya resolvieron esto. Los datos de este año dicen otra cosa.
+
+Wharton Human-AI Research y GBK Collective encuestaron a más de mil gerentes y directivos de empresas de Estados Unidos con más de mil empleados, en julio de 2026. Cuando se les preguntó a quién se hace más responsable si la IA, actuando por su cuenta, comete un error de consecuencias, ninguna respuesta llegó a 30%: 28% dijo que un equipo de gobierno o de riesgos, 26% el jefe de quien la puso a trabajar, 25% esa misma persona y 9% el proveedor. Además, 11% dijo que nadie es claramente responsable o que no sabe (Wharton y GBK, «The Adaptive Advantage», octubre de 2026).
+
+El dato que más me llamó la atención está en ese 11%. Entre gerentes y directores, 20% dice que nadie es responsable o que no puede decirlo. Entre vicepresidentes y puestos más altos, sólo 3%. Es decir, la duda está justo donde se opera el trabajo, mientras arriba se da por resuelta.
+
+Deloitte encontró algo parecido con otra muestra. En su encuesta a 3,500 líderes de 25 países, todos en empresas que ya usan IA a diario, 23% dice que no está claro quién responde cuando un sistema de IA produce un mal resultado, y 40% ya permite, al menos en un grado moderado, que la IA tome decisiones o ejecute acciones sin aprobación humana (Deloitte, «The State of AI in the Enterprise», octubre de 2026). Y Bain, en una encuesta a 150 directores de finanzas de empresas que facturan más de mil millones de dólares al año, encontró que entre las que ya tienen agentes en uso sólo 28% ha designado a alguien responsable de sus acciones o errores (Bain, «AI Agents Are Spending. Are CFOs in Control?», 23 de noviembre de 2026).
+
+Son encuestas de percepción, hechas sobre todo a empresas grandes y fuera de México. No describen a una empresa mediana de Querétaro. Pero si organizaciones con ese tamaño y esos recursos no se ponen de acuerdo, yo no supondría que en una empresa más chica la pregunta ya está contestada.
+
+#### Por qué conviene contestarla antes del error
+
+Pongo un ejemplo hipotético. Una distribuidora pone un agente a contestar por correo preguntas de existencias y precios. Un lunes, el agente le confirma a un cliente un precio de una lista que ya no está vigente, y el cliente compra con base en eso. Entonces aparecen las preguntas: quién se da cuenta, quién decide si se respeta el precio, quién le habla al cliente y quién se asegura de que el agente no se lo repita a los siguientes veinte.
+
+Si cada pregunta tiene un dueño distinto, o ninguno, el error no se resuelve: rebota entre ventas, sistemas y el proveedor. Deloitte lo dice mejor que yo: cuando la responsabilidad no está clara, «los problemas pueden pasar de un equipo a otro sin que nadie tenga la autoridad ni la obligación de resolverlos». Y con un agente eso pesa más que con una persona, porque el mismo error puede repetirse muchas veces antes de que alguien lo note.
+
+Hay dos salidas que suenan razonables y no lo son. La primera es poner la responsabilidad en el proveedor. Puede compartir parte del riesgo en un contrato, pero el cliente no le reclama al proveedor; te reclama a ti, como le reclamó Moffatt a Air Canada. La segunda es pedir que una persona revise todo lo que hace el agente. Bain advierte que, conforme las empresas pasan de decenas de agentes a cientos o miles, depender de personas para revisar decisiones rutinarias puede comerse la productividad que justificó la inversión. Responder por un resultado no es lo mismo que aprobar cada paso.
+
+En el artículo anterior escribí que un agente puede tener un trabajo asignado, pero que alguien con nombre y apellido responde por el resultado. Aquí quiero quedarme en esa segunda mitad. Mi lectura es que esa persona tiene que tener autoridad sobre el resultado en el negocio, no sólo sobre la herramienta. Quien configuró el agente sabe cómo funciona; quien responde tiene que poder decidir qué se le dice al cliente y qué se corrige.
+
+También hay un costo menos visible. Mientras nadie sabe quién responde, lo prudente es no darle al agente nada importante. Se queda contestando preguntas sencillas, la empresa se pregunta por qué no ve el valor y nadie se anima a darle más alcance. La pregunta de quién responde no frena la adopción. Es la que permite confiarle al agente un trabajo que valga la pena.
+
+Forward34 es una empresa de despliegue de IA. Antes de que un agente hable con tus clientes o mueva algo en tu operación, me interesa que esta pregunta tenga una respuesta con nombre.
+
+Si ya tienes un agente trabajando, o estás por ponerlo, y no sabrías decir quién responde cuando se equivoque, escríbeme y lo platicamos.
+
+---
+
 ## Blog: Quién puede adaptarse a la IA en tu empresa
 
 URL: https://forward34.com/blog/quien-puede-adaptarse-a-la-ia-en-tu-empresa.html
