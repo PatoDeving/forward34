@@ -536,6 +536,92 @@ Trabajamos en modalidad híbrida con organizaciones de toda América Latina.
 
 ---
 
+## Blog: Tu IA no está fallando, tus datos sí
+
+URL: https://forward34.com/blog/tu-ia-no-esta-fallando-tus-datos-si.html
+
+### Tu IA no está fallando, tus datos sí
+
+3 de diciembre de 2026 Por Héctor Hernández · 5 min de lectura
+
+Cuando un agente de IA no funciona en una empresa, casi siempre se culpa al modelo. Mi lectura es que el problema suele estar antes: el trabajo no está escrito de una forma que otra persona, o un agente, pueda operar.
+
+En octubre escribí que tener IA no es haber transformado la empresa. Hoy quiero bajar esa idea a algo que se puede revisar un lunes por la mañana, sin comité y sin comprar nada.
+
+#### Cuando dicen que la IA no funcionó
+
+Una empresa prueba un agente y el resultado no convence. La explicación que se escucha primero es el modelo: no entendió, se equivocó, todavía no está listo. A veces es cierto. Pero hay otra explicación que casi nunca se revisa y que a mí me parece muy probable: el trabajo que le pedimos al agente no estaba escrito en ningún lado.
+
+Aclaro que es una hipótesis mía, no un estudio. No tengo una medición que diga con qué frecuencia pasa. Es lo que me parece razonable al pensar cómo trabaja un agente y cómo se trabaja en una empresa.
+
+#### Qué quiero decir con «datos»
+
+Cuando digo que fallan los datos no hablo solo de bases de datos ni de hojas de cálculo. Hablo de todo lo que alguien necesita para hacer bien un trabajo:
+
+- los pasos, en orden;
+
+- las reglas, y de dónde sale cada dato;
+
+- qué se hace cuando algo no sale como siempre;
+
+- cómo se ve un trabajo bien hecho y uno mal hecho;
+
+- quién decide cuando hay duda.
+
+Una parte de eso vive en sistemas. Otra vive en chats, en notas sueltas y en la cabeza de las personas que llevan años haciendo el trabajo.
+
+#### La persona a la que todos acuden
+
+Piensa en alguien que entra nuevo a tu empresa. Si el primer día le dices «encárgate de las cotizaciones», va a tener preguntas. Y sabe a quién hacérselas: a la persona a la que todos acuden, la que sabe cómo se hace de verdad.
+
+Un agente no puede acercarse a su escritorio. Trabaja con lo que está escrito y con lo que le dejaron a la mano. Si lo que sabe esa persona no está escrito, el agente opera a ciegas, y cuando le falta un dato rellena el hueco con lo más probable. Eso no es un defecto del modelo. Es lo que hace cualquiera, persona o máquina, cuando le piden un trabajo sin darle lo necesario para hacerlo.
+
+#### Un ejemplo hipotético
+
+Imagina una empresa de servicios que cotiza trabajos todas las semanas. Existe una lista de precios. Pero Laura, que lleva años en el área, sabe que a ciertos clientes de largo plazo se les respeta el precio anterior, y que cuando un trabajo incluye cierto material se pide anticipo. Nada de eso está escrito.
+
+Ponen un agente a redactar cotizaciones. El agente sigue la lista de precios y los documentos que tiene. Las cotizaciones le salen mal a Laura, porque le faltan justo las excepciones que ella lleva en la cabeza. La empresa concluye que la IA no sirve para cotizar.
+
+Es un ejemplo inventado para explicar la idea, no un caso de un cliente. Lo que muestra es que el agente hizo lo que podía con lo que leyó. El hueco estaba en el trabajo, y habría estado ahí aunque lo hiciera una persona recién contratada.
+
+#### Una prueba que puedes hacer sin tecnología
+
+Elige un solo flujo de tu operación. Uno que se repita cada semana: cotizar, dar de alta a un cliente, cobrar, atender un pedido. Y revisa tres cosas:
+
+- ¿Está escrito, paso a paso?
+
+- ¿Están escritas sus excepciones, lo que se hace cuando algo no sale como siempre?
+
+- ¿Alguien con nombre y apellido responde por el resultado?
+
+Después, la prueba del lunes. Si el lunes entrara una persona nueva a tu empresa, o un agente de IA, ¿podría operar ese flujo sin preguntarle a quien siempre sabe?
+
+Si la respuesta es no, ese es el primer trabajo. Todavía no necesita IA, y escribirlo ya sirve aunque nunca pongas un agente a hacerlo: la próxima persona que llegue lo va a agradecer.
+
+#### Antes de automatizar, mide dónde estás
+
+Hay un paso que casi siempre se salta. Antes de poner un agente, anota cómo está hoy ese flujo: cuánto tarda de principio a fin, cuántas veces espera a una persona y cuántas veces hay que corregirlo.
+
+No lo digo para prometer una mejora. Lo digo porque sin ese punto de partida no vas a saber si el agente mejoró algo o solo movió el trabajo de lugar. Y puede pasar que, al medir, descubras que el flujo tenía un problema que no era de IA.
+
+Una advertencia sobre las pruebas: una muestra pequeña sirve para encontrar fallas, no para demostrar un ahorro. Si alguien te presenta una prueba de dos semanas como prueba de retorno, pide ver la línea base.
+
+#### Por qué un solo flujo
+
+Mucha gente quiere empezar por diez procesos a la vez. Yo prefiero uno, por tres razones. Con uno puedes ver todo el camino, de punta a punta. Con uno es evidente quién responde. Y con uno, lo que aprende la empresa se queda en la empresa y se puede repetir en el siguiente.
+
+Creo, además, que ejecutar se está volviendo más fácil y especificar bien no. Quien describe mejor su trabajo, con sus excepciones y su criterio de lo que está bien hecho, le saca más provecho a la misma tecnología que tiene su competidor. Ya lo dije en octubre: tu competidor puede contratar los mismos modelos que tú. Lo que no puede copiar es cómo está escrito tu trabajo.
+
+#### Lo que esto significa para Forward34
+
+Forward34 es una empresa de despliegue de IA. Mi tesis es que a un agente le sirve más tener buen contexto y datos bien ordenados que un software hecho a la medida. A medida solo si una prueba demuestra que hace falta; hasta entonces, primero el contexto.
+
+Para mí, un despliegue no termina cuando el agente contesta bien una vez. Termina cuando otra persona puede operar el flujo y recuperarlo si algo falla. Es un criterio con el que entiendo el trabajo, y no lo presento como un resultado medido en clientes.
+
+Si tienes un flujo en mente y no sabes si está listo para que lo opere un agente, escríbeme. Una conversación de 30 minutos suele bastar para saber si tiene sentido trabajar juntos.
+
+---
+
 ## Blog: ¿Quién responde cuando el agente se equivoca?
 
 URL: https://forward34.com/blog/quien-responde-cuando-el-agente-se-equivoca.html

@@ -44,7 +44,7 @@
     </url>
     <url>
         <loc>https://forward34.com/blog/</loc>
-        <lastmod>2026-12-01</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -53,6 +53,12 @@
         <lastmod>2026-11-24</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://forward34.com/blog/tu-ia-no-esta-fallando-tus-datos-si.html</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
     </url>
     <url>
         <loc>https://forward34.com/blog/quien-responde-cuando-el-agente-se-equivoca.html</loc>
