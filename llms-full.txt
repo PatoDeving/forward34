@@ -536,6 +536,48 @@ Trabajamos en modalidad híbrida con organizaciones de toda América Latina.
 
 ---
 
+## Blog: La IA ya está lista. ¿Tu empresa?
+
+URL: https://forward34.com/blog/ia-ya-esta-lista-tu-empresa.html
+
+### La IA ya está lista. ¿Tu empresa?
+
+13 de diciembre de 2026 Por Héctor Hernández · 3 min de lectura
+
+El freno de la IA casi nunca es la tecnología: es lo que pasa dentro de la empresa.
+
+Hace unos días vi la entrevista que Sam Altman, CEO de OpenAI, dio al podcast de a16z. Habla de muchas cosas que suenan a ciencia ficción, pero la frase que me pareció más útil para quien dirige una empresa fue otra: «the machines get to work in machine time and people still have to work at people time» (las máquinas trabajan a tiempo de máquina y las personas seguimos trabajando a tiempo de persona) (min. 12:20).
+
+Lo veo seguido. La tecnología mejora cada mes. Lo que no avanza al mismo ritmo es lo que pasa dentro de la empresa: la información está repartida entre correos, hojas de cálculo y la cabeza de dos o tres personas; nadie tiene claro quién da acceso a qué sistema, y las decisiones se quedan esperando en algún escritorio.
+
+#### Los agentes no trabajan a ciegas
+
+En la misma entrevista, Altman cuenta que en matemáticas ya se han coordinado miles de agentes sobre un mismo problema, y que eso es una nueva forma de escalar (min. 32:20). Suena lejano, pero la lógica aplica igual a una empresa mediana: un agente, o diez, rinde lo que rinde la información que le das. Si los datos están desordenados o el contexto no está escrito en ningún lado, el agente se equivoca y la conclusión fácil es que «la IA no sirve».
+
+Altman también dice que las empresas que hoy casi no usan IA la van a usar mucho más, y agrega: «we still are not being that creative in the scale of our ambition with what we can do with these models» (todavía no somos lo bastante ambiciosos con lo que podemos hacer con estos modelos) (min. 34:24). Estoy de acuerdo, pero la ambición se queda en idea si la casa no está en orden.
+
+#### Qué tener listo antes de empezar
+
+No hace falta un proyecto enorme para avanzar. Hace falta resolver tres preguntas internas:
+
+- ¿Dónde está tu información? Qué fuentes de datos tienes (sistema administrativo, CRM, hojas de cálculo, correos, manuales) y cuáles son confiables.
+
+- ¿Quién da los accesos? Una persona responsable que invite a cada sistema con los permisos adecuados. Nunca contraseñas por WhatsApp o por correo.
+
+- ¿Quién valida y decide? Alguien con autoridad para revisar lo que entrega el agente y decir «esto sí» o «esto no». Sin esa persona, cualquier piloto se atora.
+
+Ninguna de las tres es tecnológica. Las tres dependen de ti y de tu equipo, y son las que más suelen frenar un proyecto.
+
+#### Entregables que se pueden revisar
+
+Altman lo admite: «I don't feel like I can make a super confident prediction about 2029» (no me siento capaz de hacer una predicción muy segura sobre 2029) (min. 30:40). Si quien dirige OpenAI no se atreve a predecir tres años, no tiene sentido que tu plan de IA dependa de un pronóstico a cinco. Por eso en Forward34 trabajamos con entregables que se pueden verificar: algo concreto que tu equipo puede revisar, usar y juzgar.
+
+Si quieres saber qué tan lista está tu empresa para poner agentes a trabajar, platiquemos. Podemos empezar con un diagnóstico: dónde está tu información, quién decide y por dónde conviene arrancar.
+
+Héctor Hernández CEO y cofundador de Forward34
+
+---
+
 ## Blog: Tu IA no está fallando, tus datos sí
 
 URL: https://forward34.com/blog/tu-ia-no-esta-fallando-tus-datos-si.html
