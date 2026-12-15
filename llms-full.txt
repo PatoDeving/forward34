@@ -536,6 +536,54 @@ Trabajamos en modalidad híbrida con organizaciones de toda América Latina.
 
 ---
 
+## Blog: Cuando tu cliente habla con una IA
+
+URL: https://forward34.com/blog/cuando-tu-cliente-habla-con-una-ia.html
+
+### Cuando tu cliente habla con una IA
+
+15 de diciembre de 2026 Por Héctor Hernández · 5 min de lectura
+
+De todas las formas de usar inteligencia artificial en una empresa, la que más tentación genera es ponerla a atender clientes. La cuenta parece sencilla: un asistente que contesta a cualquier hora, que no se cansa y que cuesta menos que ampliar el equipo. Entiendo el atractivo. Pero me parece que esa cuenta deja fuera lo más importante, que es lo que vive el cliente del otro lado.
+
+#### Lo que dicen los clientes
+
+Gartner encuestó a 3,566 clientes de empresas, tanto consumidores como compradores de otras empresas, entre febrero y marzo de 2026. La mitad dijo que sus interacciones son más fáciles cuando la empresa usa IA generativa. Y 87% dijo que es indispensable que la empresa ofrezca la opción de hablar con una persona cuando usa IA. Entre quienes no estaban dispuestos a usar IA, lo que más los haría cambiar de opinión era saber que pueden pasar a una persona si lo necesitan (Gartner, 4 de agosto de 2026).
+
+Una encuesta anterior de la misma firma, con 5,728 clientes en diciembre de 2023, encontró que 64% preferiría que las empresas no usaran IA en su servicio al cliente, y que la preocupación principal no era la tecnología en sí: era que se volviera más difícil hablar con una persona (Gartner, 9 de julio de 2024).
+
+Gartner vende análisis y asesoría a las mismas áreas de servicio que estudia, sus encuestas no son de México y la de 2023 ya tiene tres años. Aun así, el cambio entre una y otra me parece revelador. El cliente no rechaza la IA. Rechaza que la IA se convierta en una pared.
+
+#### La pared
+
+Pongamos un ejemplo hipotético. Una distribuidora pone un asistente en el chat de su página. Un cliente con un pedido grande necesita cambiar la fecha de entrega porque su obra se retrasó. El asistente le explica la política de entregas, le ofrece el enlace para rastrear el pedido y le pregunta si hay algo más en lo que pueda ayudar. El cliente escribe otra vez, con otras palabras. Recibe casi la misma respuesta. Al tercer intento llama por teléfono, molesto, y tiene que contar todo desde el principio.
+
+En el reporte interno, esa conversación puede aparecer como atendida por el asistente. Para el cliente, fue la experiencia de no poder resolver algo con su proveedor. La distancia entre esas dos versiones es justo lo que una empresa no ve cuando mide cuántas conversaciones dejaron de llegar a una persona en lugar de cuántos problemas se resolvieron.
+
+Gartner lo dice de manera directa en el mismo comunicado de 2026: cuando los clientes tienen que pasar por varios intentos fallidos con la IA antes de llegar a una persona, es menos probable que vuelvan a usar esa herramienta (Gartner, 4 de agosto de 2026).
+
+#### Lo que llega a tu empresa es lo difícil
+
+Hay otro dato en esa encuesta que me parece todavía más importante para quien dirige. En su interacción de servicio más reciente, los clientes tuvieron alrededor de tres veces más probabilidades de usar herramientas como ChatGPT, Gemini o Copilot que el chat de la propia empresa. Según Gartner, los clientes empiezan por fuera, pero siguen acudiendo a la empresa cuando necesitan hacer una operación, consultar información de su cuenta o resolver algo complejo (Gartner, 4 de agosto de 2026).
+
+Si eso es así, las preguntas fáciles se van a contestar cada vez más fuera de tu empresa. Lo que llegue a tus canales va a ser lo que sólo tú puedes resolver: el cambio en un pedido, la factura que no cuadra, la excepción. Justo los casos en los que una respuesta genérica es peor que no contestar, y en los que el cliente decide si sigue trabajando contigo.
+
+#### La cuenta que no se hace
+
+Muchas empresas llegaron a la IA en servicio con una meta de reducir personal. Gartner preguntó a 321 líderes de servicio al cliente en octubre de 2025 y sólo 20% había reducido su equipo por la IA; la mayoría lo mantenía estable mientras atendía a más clientes. La misma firma pronostica que, para 2027, la mitad de las empresas que atribuyeron recortes a la IA volverá a contratar gente para funciones parecidas (Gartner, 2 de febrero de 2026). Es un pronóstico, no un hecho, pero coincide con lo que dicen los clientes.
+
+No creo que la conclusión sea dejar a la IA fuera de la atención a clientes. La mitad de los clientes dice que les facilita las cosas, y hay mucho trabajo repetitivo que una persona no tendría por qué hacer. La conclusión es que poner IA frente a un cliente no es una decisión de costos. Es una decisión sobre la relación con ese cliente.
+
+Por eso, antes de preguntar cuánto se ahorra, a mí me interesa que la dirección pueda contestar otras cosas. Qué casos queremos que la IA resuelva y cuáles no. Qué pasa en el momento en que no puede, quién toma la conversación y si esa persona se entera de lo que ya se habló. Y cómo vamos a saber si el cliente resolvió lo que necesitaba, no sólo si dejó de escribir.
+
+Si no hay respuesta clara a esas preguntas, lo que la empresa pone frente al cliente no es un mejor servicio. Es una forma más elegante de hacerlo esperar.
+
+Forward34 es una empresa de despliegue de IA. Cuando una empresa me cuenta que quiere poner IA a atender a sus clientes, lo primero que me interesa entender es qué le pasa hoy al cliente cuando escribe y qué tendría que pasarle.
+
+Si estás pensando en poner IA frente a tus clientes, o ya lo hiciste y no sabes si les está ayudando, escríbeme y lo platicamos.
+
+---
+
 ## Blog: La IA ya está lista. ¿Tu empresa?
 
 URL: https://forward34.com/blog/ia-ya-esta-lista-tu-empresa.html

@@ -25,6 +25,7 @@ const PAGINAS = [
 
 // Del más reciente al más antiguo, igual que blog/index.html.
 const BLOG = [
+    'cuando-tu-cliente-habla-con-una-ia',
     'ia-ya-esta-lista-tu-empresa',
     'tu-ia-no-esta-fallando-tus-datos-si',
     'quien-responde-cuando-el-agente-se-equivoca',
